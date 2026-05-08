@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Massage & Body Care</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+overflow-x:hidden;
+}
+
+.hero{
+min-height:100vh;
+background:
+linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.7)),
+url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1400');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:40px 20px;
+}
+
+.container{
+max-width:1200px;
+width:100%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+align-items:center;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(10px);
+border-radius:25px;
+padding:20px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:420px;
+object-fit:cover;
+border-radius:20px;
+margin-bottom:15px;
+}
+
+.card h2{
+font-size:32px;
+margin-bottom:10px;
+color:#ffcc8a;
+}
+
+.card p{
+font-size:16px;
+line-height:1.6;
+margin-bottom:20px;
+color:#eee;
+}
+
+.btn{
+display:block;
+width:100%;
+padding:16px;
+margin-top:12px;
+border:none;
+border-radius:50px;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+text-decoration:none;
+transition:0.3s;
+}
+
+.btn1{
+background:#ff4d6d;
+color:white;
+}
+
+.btn2{
+background:#ffb703;
+color:#111;
+}
+
+.btn3{
+background:#8338ec;
+color:white;
+}
+
+.btn:hover{
+transform:scale(1.05);
+opacity:0.9;
+}
+
+.top-title{
+text-align:center;
+margin-bottom:30px;
+}
+
+.top-title h1{
+font-size:60px;
+color:#ffcc8a;
+margin-bottom:10px;
+}
+
+.top-title p{
+font-size:22px;
+color:#f1f1f1;
+}
+
+@media(max-width:768px){
+
+.top-title h1{
+font-size:42px;
+}
+
+.card img{
+height:360px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+<div style="width:100%;">
+
+<div class="top-title">
+<h1>Massage & Body Care</h1>
+<p>Relax • Refresh • Feel Special</p>
+</div>
+
+<div class="container">
+
+<div class="card">
+
+<img src="https://i.ibb.co/wr6103Yn/IMG-1817.jpg" alt="Layla"/>
+
+<h2>Layla</h2>
+
+<p>
+Soft touch specialist with relaxing body therapy sessions designed
+to melt stress away and leave you refreshed.
+</p>
+
+<a class="btn btn1" href="https://shrinkme.click/B0ykvVo">
+Book Layla Now
+</a>
+
+</div>
+
+<div class="card">
+
+<img src="https://i.ibb.co/Tx5pshkm/IMG-1818.jpg" alt="Zuri"/>
+
+<h2>Zuri</h2>
+
+<p>
+Deep tissue expert offering premium relaxation and personalized
+care sessions in a calm atmosphere.
+</p>
+
+<a class="btn btn2" href="https://shrinkme.click/B0ykvVo">
+Get Relaxed With Zuri
+</a>
+
+</div>
+
+<div class="card">
+
+<img src="https://i.ibb.co/tMGcMTw7/IMG-1819.jpg" alt="Nia"/>
+
+<h2>Nia</h2>
+
+<p>
+Luxury body care experience with soothing massage sessions
+focused on comfort and satisfaction.
+</p>
+
+<a class="btn btn3" href="https://shrinkme.click/B0ykvVo">
+Start Session With Nia
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>
